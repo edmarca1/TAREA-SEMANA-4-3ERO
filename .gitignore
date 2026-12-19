@@ -1,0 +1,12 @@
+# Compilación
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+TestResults/
+
+# Archivos temporales de Word
+~$*
